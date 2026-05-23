@@ -179,6 +179,7 @@ function getFilterBoxHtml(settings: FilterSettings) {
           <Fragment key="5">5 ★</Fragment>
           <Fragment key="6">6 ★</Fragment>
           <Fragment key="11">5 ★, 6 ★</Fragment>
+          <Fragment key="14">3 ★, 5 ★, 6 ★</Fragment>
         </Selectric>
 
         <Selectric
