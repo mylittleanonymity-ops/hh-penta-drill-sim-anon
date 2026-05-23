@@ -614,6 +614,7 @@ function matchesFilter(settings: FilterSettings, girl: AvailableGirl) {
   function matchGrade(girl: AvailableGirl, grade: string) {
     if (grade === 'all') return true;
     if (grade === '11') return girl.nb_grades >= 5;
+    if (grade === '14') return girl.nb_grades >= 3;
     return grade === String(girl.nb_grades);
   }
 
